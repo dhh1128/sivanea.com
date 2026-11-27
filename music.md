@@ -7,6 +7,7 @@ slug: music
 * [Tolemis](tolemis)
 
 ## Albums
+* [Cretaceous Drift (novel soundtrack)](https://suno.com/playlist/b4975452-4105-48ab-85b2-231cf3579d91) (work in progress)
 * [Tender Iron](https://suno.com/playlist/43b124b5-8297-4204-832b-206e7cf23e7d) (work in progress)
 * [Cordimancy (novel soundtrack)](https://distrokid.com/hyperfollow/tolemis/cordimancy-novel-soundtrack) (2026)
 * [Pianissimo](https://distrokid.com/hyperfollow/tolemis/pianissimo) (2026)
