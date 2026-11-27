@@ -2,6 +2,9 @@
 title: Novels
 slug: novels
 ---
+* [Cretaceous Drift](cretaceous-drift) (work in progress)
+    * [Gallery](cretaceous-drift/gallery)
+    * [Soundtrack](cretaceous-drift/soundtrack)
 * [Cordimancy](cordimancy)
     * [Free Preview](cordimancy/preview.pdf)
     * [Content Advisory](cordimancy/a-content-advisory)
