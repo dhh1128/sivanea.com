@@ -6,7 +6,7 @@ slug: the-leaf-pile
 
 Lyrics are by [me collaborating with AI](ai-collab).
 
-[listen to a performance of the song](https://suno.com/s/u9IKxbC693OmDFsw) 
+[listen to a performance of the song](https://suno.com/song/ee580520-13ab-423e-93af-919f0b9648f9) 
 
 <figure>
 <img src="assets/the-leaf-pile.jpg" />
