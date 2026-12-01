@@ -2,8 +2,9 @@ remap = ['^(file:.*/[^/.]+)$ $1.md'] # resolve extensionless internal links (any
 require_https = true
 
 # Hosts that block automated checkers — a bot gets 401/403 even though the page
-# is live in a browser (storefronts, contest pages, AI image generators).
-exclude = ['^https?://.*(openart.ai|midjourney.com|openai.com|distrokid.com|99designs.com)/']
+# is live in a browser (storefronts, contest pages, AI image generators, and
+# Google Maps, which answers GitHub's runners with 403).
+exclude = ['^https?://.*(openart.ai|midjourney.com|openai.com|distrokid.com|99designs.com)/', '^https?://(www\.)?google\.com/maps']
 
 # A 429 means the host rate-limited the checker, not that the link is broken;
 # tolerate it (e.g. upload.wikimedia.org). Lower concurrency to provoke it less.
